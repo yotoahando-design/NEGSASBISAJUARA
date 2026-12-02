@@ -1,0 +1,322 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seleksi OSIS - Dzaky Arya Admaja</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #0f172a;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            font-size: 22px;
+        }
+
+        header span {
+            color: #38bdf8;
+        }
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #0f172a, #1e40af);
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            animation: muncul 1s ease;
+        }
+
+        .greeting {
+            color: #7dd3fc;
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            color: #cbd5e1;
+            font-size: 18px;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 28px;
+            background: #38bdf8;
+            color: #0f172a;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: white;
+            transform: translateY(-3px);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 30px;
+            margin-bottom: 35px;
+            color: #0f172a;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 16px;
+            box-shadow: 0 5px 20px rgba(15, 23, 42, 0.06);
+            border-left: 5px solid #38bdf8;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+        }
+
+        .card h3 {
+            color: #1d4ed8;
+            margin-bottom: 15px;
+            font-size: 21px;
+        }
+
+        .card p,
+        .card li {
+            color: #475569;
+        }
+
+        .card ul {
+            padding-left: 22px;
+        }
+
+        .profile {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .profile-item {
+            background: #f8fafc;
+            padding: 18px;
+            border-radius: 10px;
+        }
+
+        .profile-item strong {
+            display: block;
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        .profile-item p {
+            color: #0f172a;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            background: #0f172a;
+            color: #cbd5e1;
+        }
+
+        footer h3 {
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        @keyframes muncul {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .profile {
+                grid-template-columns: 1fr;
+            }
+
+            .card {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>NEGSAS<span> OSIS</span></h2>
+        <p>Seleksi Calon Pengurus</p>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+
+            <p class="greeting" id="greeting">
+                Selamat malam kakak pengurus OSIS
+            </p>
+
+            <h1>Dzaky Arya <span>Admaja</span></h1>
+
+            <p>
+                Calon Pengurus OSIS<br>
+                SMP Negeri 1 Sidoharjo | Kelas 7F
+            </p>
+
+            <a href="#profil" class="button">
+                Kenali Saya
+            </a>
+
+        </div>
+    </section>
+
+    <section class="container" id="profil">
+
+        <h2 class="section-title">Tentang Saya</h2>
+
+        <div class="card">
+            <h3>01. Identitas Diri</h3>
+
+            <div class="profile">
+                <div class="profile-item">
+                    <strong>Nama Lengkap</strong>
+                    <p>Dzaky Arya Admaja</p>
+                </div>
+
+                <div class="profile-item">
+                    <strong>Kelas</strong>
+                    <p>7F</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>02. Visi</h3>
+
+            <p>
+                Mewujudkan OSIS yang aktif, kreatif, dan dekat
+                dengan siswa untuk menciptakan Negsas yang lebih baik.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>03. Misi</h3>
+
+            <ul>
+                <li>Menjadi wadah aspirasi dan ide kreatif siswa.</li>
+                <li>Menciptakan kegiatan sekolah yang seru dan bermanfaat.</li>
+                <li>Meningkatkan kekompakan dan rasa peduli antar siswa.</li>
+                <li>Mengembangkan potensi siswa melalui kegiatan positif.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>04. Alasan Mengikuti OSIS</h3>
+
+            <p>
+                Saya ingin mengikuti OSIS untuk menambah pengalaman,
+                belajar bekerja sama, dan melatih rasa tanggung jawab.
+                Selain itu, saya ingin ikut berkontribusi dalam kegiatan
+                sekolah dan memberikan ide-ide yang bermanfaat bagi
+                teman-teman.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>05. Prestasi dan Pengalaman</h3>
+
+            <p>
+                Saya memiliki pengalaman dalam bidang elektronika
+                dan program coding. Saya pernah membuat OLED Display,
+                website, dan situs sendiri.
+            </p>
+        </div>
+
+    </section>
+
+    <footer>
+        <h3>Terima Kasih</h3>
+
+        <p>
+            Terima kasih kepada kakak pengurus OSIS
+            yang telah meluangkan waktu untuk mengenal saya.
+        </p>
+
+        <p style="margin-top: 15px;">
+            © 2026 Dzaky Arya Admaja
+        </p>
+    </footer>
+
+    <script>
+        const jam = new Date().getHours();
+        const greeting = document.getElementById("greeting");
+
+        if (jam >= 4 && jam < 11) {
+            greeting.textContent =
+                "Selamat pagi kakak pengurus OSIS";
+        } else if (jam >= 11 && jam < 15) {
+            greeting.textContent =
+                "Selamat siang kakak pengurus OSIS";
+        } else if (jam >= 15 && jam < 18) {
+            greeting.textContent =
+                "Selamat sore kakak pengurus OSIS";
+        } else {
+            greeting.textContent =
+                "Selamat malam kakak pengurus OSIS";
+        }
+    </script>
+
+</body>
+</html>
